@@ -1,0 +1,12 @@
+{
+  "segment": "S3_with_padding",
+  "window_s": [
+    16.35,
+    20.684
+  ],
+  "n_scans": 43,
+  "tau_xcorr_ms": 80.0,
+  "tau_cp5_ms": 86.0,
+  "diff_ms": -6.0,
+  "min_yaw_rate_rmse_rad_s": 0.08183267900230604
+}

@@ -32,8 +32,8 @@ Vì sao sai số vị trí của IMU tăng theo t²: gia tốc kế có bias h�
 
 | Triệu chứng | Nguyên nhân | Phép thử để phân biệt | Số đo trên log của bạn | Cách sửa | Sửa ở đâu |
 |---|---|---|---|---|---|
-| Đứng yên: lệch 14.24 px (RMS) | Sai số lắp đặt extrinsics (θ, d) trong T_B_L | Fit du = a + b/Z trên S0: phần hằng a ứng với lệch xoay θ, phần 1/Z ứng với lệch tịnh tiến d | θ = 1.171°, d = -4.34 cm; RMS tái chiếu trước/sau khi sửa: 14.24 / 0.082 px | Cập nhật T_B_L = make_T(rot_z(θ) @ R_cũ, t_cũ + (0, d, 0)), giữ nguyên T_B_C | File calib (`calib_corrected.json`, trường `T_B_L`) |
-| Khi chạy: lệch 0.129 m ở S1 | Độ trễ timestamp LiDAR τ (`t_point = scan_stamp - τ + t_rel`) | So độ dịch theo vận tốc (S1/S2) và so đường cost τ giữa S0 (phẳng) với S3 (đáy nhọn) | τ = 86.0 ms; độ dịch ở S1/S2 = 0.129 / 0.062 m (tỉ lệ 2.07) | Trừ τ khỏi `scan_stamp` và nội suy pose đưa điểm từ `t_point` về `t_cam` | Driver gắn timestamp LiDAR và bước nội suy pose trong pipeline |
+| Đứng yên: lệch 14.24 px (RMS) | Sai số lắp đặt extrinsics (θ, d) trong T_B_L | Fit du = a + b/Z trên S0 (`fig_cp4_du_vs_Z.png`): cọc gần Z = 5.68 m lệch 11.59 px, cọc xa Z = 29.63 m lệch 15.50 px (hằng số a ứng với θ, phần 1/Z ứng với d) | θ = 1.171°, d = -4.34 cm; RMS tái chiếu trước/sau khi sửa: 14.24 / 0.082 px | Cập nhật T_B_L = make_T(rot_z(θ) @ R_cũ, t_cũ + (0, d, 0)), giữ nguyên T_B_C | File calib (`calib_corrected.json`, trường `T_B_L`). Kiểm lại sau va chạm: chạy S0 đứng yên, nếu RMS > 1 px thì chạy lại `refine_extrinsics` |
+| Khi chạy: lệch 0.129 m ở S1 | Độ trễ timestamp LiDAR τ (`t_point = scan_stamp - τ + t_rel`) | So độ dịch theo vận tốc (S1 1.5 m/s vs S2 0.75 m/s) và đường cost τ giữa S0 (phẳng ~0.89 px) với S3 (đáy nhọn giảm từ 141.48 px xuống 1.14 px, `fig_cp5_cost.png`) | τ = 86.0 ms; độ dịch ở S1/S2 = 0.129 / 0.062 m (tỉ lệ 2.07) | Trừ τ khỏi `scan_stamp` và nội suy pose đưa điểm từ `t_point` về `t_cam` | Driver gắn timestamp LiDAR và bước nội suy pose trong pipeline |
 
 Hình dẫn chứng: `results/fig_cp4_du_vs_Z.png`, `results/fig_cp5_cost.png`.
 

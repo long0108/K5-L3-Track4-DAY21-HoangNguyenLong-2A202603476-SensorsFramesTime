@@ -1,0 +1,76 @@
+{
+  "version": "v1.0-mini",
+  "n_samples": 10,
+  "samples": [
+    {
+      "sample_token": "ca9a282c9e77460f8360f564131a8af5",
+      "n_points": 2879,
+      "dt_cam_minus_lidar_ms": -35.491,
+      "speed_mps": 9.214099966825824,
+      "median_pixel_shift": 12.762352203845845
+    },
+    {
+      "sample_token": "3950bd41f74548429c0f7700ff3d8269",
+      "n_points": 2844,
+      "dt_cam_minus_lidar_ms": -35.621,
+      "speed_mps": 8.370960912669874,
+      "median_pixel_shift": 9.348309793215844
+    },
+    {
+      "sample_token": "5bbeb4e68d51413f81a370cb33ef27fb",
+      "n_points": 2323,
+      "dt_cam_minus_lidar_ms": -35.386,
+      "speed_mps": 2.3088487145733674e-05,
+      "median_pixel_shift": 0.025196517261059276
+    },
+    {
+      "sample_token": "5991fad3280c4f84b331536c32001a04",
+      "n_points": 2669,
+      "dt_cam_minus_lidar_ms": -37.695,
+      "speed_mps": 7.430179565133777,
+      "median_pixel_shift": 10.160824899961616
+    },
+    {
+      "sample_token": "35833ae5808e4ef186d1fdebac3d9cf6",
+      "n_points": 2750,
+      "dt_cam_minus_lidar_ms": -36.866,
+      "speed_mps": 8.680891654779288,
+      "median_pixel_shift": 11.298461208035487
+    },
+    {
+      "sample_token": "f3e7e088082d4aabb9a3bf504d4ac904",
+      "n_points": 3096,
+      "dt_cam_minus_lidar_ms": -37.645,
+      "speed_mps": 9.861024662238605e-05,
+      "median_pixel_shift": 0.03169051457892261
+    },
+    {
+      "sample_token": "de9432d4fc7a4e5a985e2bc628eb614c",
+      "n_points": 2675,
+      "dt_cam_minus_lidar_ms": -35.527,
+      "speed_mps": 12.01346166365714,
+      "median_pixel_shift": 14.09071818190272
+    },
+    {
+      "sample_token": "7f594234e8034228b1a7d727f1981e09",
+      "n_points": 3121,
+      "dt_cam_minus_lidar_ms": -34.43,
+      "speed_mps": 3.6703670865951397,
+      "median_pixel_shift": 19.940629656417105
+    },
+    {
+      "sample_token": "a401b5ee030547ab8678a563f13b4731",
+      "n_points": 2928,
+      "dt_cam_minus_lidar_ms": -35.747,
+      "speed_mps": 14.918512269718594,
+      "median_pixel_shift": 15.873103262882795
+    },
+    {
+      "sample_token": "fe40762a54e1414da73de751877ad576",
+      "n_points": 2522,
+      "dt_cam_minus_lidar_ms": -35.614,
+      "speed_mps": 12.585509826158361,
+      "median_pixel_shift": 14.772265401623814
+    }
+  ]
+}
